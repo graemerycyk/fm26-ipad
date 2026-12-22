@@ -1,0 +1,13 @@
+{
+  "Frameworks/GameAssembly.dylib": "7886b66692c18504de32ad3973fe4c9afc3edfe12a6941b44e83627cb9563e26",
+  "Frameworks/UnityPlayer.dylib": "8786d7b8c96e1341f28fcb97900d833ee3944ef9f3c362f0b6f047f39410d9dd",
+  "MacOS/Football Manager 26": "75a6f87e4ac109a16e3f9297956d24a49434ffa89368c45d5df103565946140b",
+  "PlugIns/Backtrace-Unity-Mac-bundle.bundle/Contents/MacOS/Backtrace-Unity-Mac-bundle": "459d151d54bf1c7f3034cfbfcda81e53864b61b24379fa93958b27de8602d20a",
+  "PlugIns/GadsmeMacPlugin.bundle/Contents/MacOS/GadsmePlugin": "aa92750f096471b9e2835ea064d9d2902fa96ee83af28df7894d6072289ae21c",
+  "PlugIns/game_plugin.bundle/Contents/Frameworks/PlayFabMultiplayerFramework_macOS.framework/Versions/A/PlayFabMultiplayerFramework_macOS": "9d20ae205177ad14d989fe0e8cc0a9cc7947fd6ed2315d5cc345c4764f57dc43",
+  "PlugIns/game_plugin.bundle/Contents/Frameworks/PlayFabPartyMac.framework/Versions/A/PlayFabPartyMac": "fafb12577ab724a98e1fad5cb99ee9615da2152d34654b82df9e5fa4526b55a6",
+  "PlugIns/game_plugin.bundle/Contents/Frameworks/libEOSSDK-Mac-Shipping.dylib": "1d9d350a850c50853e833c0747aef8e3bda82730ba7047a05d52903240ff9fd7",
+  "PlugIns/game_plugin.bundle/Contents/Frameworks/libsteam_api.dylib": "c971fe926352e1904950683e04030f54d53400379255b934302654fc25399f96",
+  "PlugIns/game_plugin.bundle/Contents/MacOS/game_plugin": "de6b048ab1a95fd4ae683a7d751a33645183a9a570fa1c2fba32fd308ca87979",
+  "PlugIns/lib_burst_generated.bundle": "794594cd4fc3ac0f68a7b967b747a2ee623f8426287c6c35ab7ee34e39074c35"
+}
